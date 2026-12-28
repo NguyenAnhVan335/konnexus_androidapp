@@ -1,6 +1,6 @@
 /// Cấu hình địa chỉ backend dùng chung cho toàn bộ ứng dụng.
 ///
-/// Có thể ghi đè khi build mà không sửa code:
+/// Có thể ghi đè khi build:
 /// `flutter run --dart-define=KONNEXUS_API_BASE_URL=http://192.168.1.20:8080`
 ///
 /// Lưu ý: Android Emulator không dùng được `localhost` để trỏ tới máy tính;

@@ -223,7 +223,7 @@ class _PostDetailPageState extends State<PostDetailPage> {
     return null;
   }
 
-  /// Hiển thị một nút bình luận và đệ quy các trả lời (thụt lề theo cấp).
+  /// Hiển thị một nút bình luận và đệ quy các trả lời.
   Widget _buildCommentNode(
     CommentNode node,
     PostDetailController controller, {

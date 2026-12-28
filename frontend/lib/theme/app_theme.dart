@@ -6,7 +6,7 @@ import 'app_spacing.dart';
 
 /// Cấu hình ThemeData cho chế độ sáng/tối theo màu nhấn đang chọn.
 ///
-/// Material 3 đầy đủ: bo góc 14–16, AppBar phẳng, ô nhập filled bo tròn,
+/// Material 3: bo góc 14–16, AppBar phẳng, ô nhập filled bo tròn,
 /// button cùng chiều cao 46, SnackBar nổi bo tròn, chuyển trang mượt.
 class AppTheme {
   const AppTheme._();

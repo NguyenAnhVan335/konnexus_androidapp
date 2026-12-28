@@ -43,7 +43,7 @@ Mở app → đăng nhập tài khoản ADMIN → **Cài đặt → Bảng đi�
 ## 4. Chạy trên Windows (desktop)
 
 ```powershell
-cd D:\General\UNI\7\Android\konnexus_android_team2\frontend
+cd D:\General\UNI\7\Android\konnexus\konnexus_android_team2\frontend
 
 & "D:\General\UNI\7\Android\_ui_ref\flutter\bin\flutter.bat" run -d chrome --dart-define=KONNEXUS_API_BASE_URL=http://localhost:8080
 ```
