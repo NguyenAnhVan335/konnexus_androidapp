@@ -386,7 +386,7 @@ Sau khi sửa **frontend**: build lại APK hoặc dùng `flutter run` (hot relo
 | `docs/PROJECT_STRUCTURE.md` | Kiến trúc chi tiết, luồng dữ liệu, quy ước code (file nội bộ) |
 | `docs/FE_IMPLEMENTATION_REPORT.md` | Báo cáo triển khai frontend (file nội bộ) |
 
-> Thư mục `docs/` nằm trong `.gitignore` (tài liệu nội bộ của nhóm).
+> Thư mục `docs/` là tài liệu nội bộ của nhóm.
 
 ---
 
@@ -394,7 +394,7 @@ Sau khi sửa **frontend**: build lại APK hoặc dùng `flutter run` (hot relo
 
 <div align="center">
 
-**Konnexus** — Đồ án môn học Lập trình Android · Nhóm `konnexus_android_team2`
+**Konnexus** — Sản phẩm của môn học Lập trình Android · Nhóm 2: Nguyễn Ánh Vân, Nguyễn Như Lân, Nguyễn Trung Kiên, Hoàng Văn Hiếu, Âu Văn Đạo.
 
 </div>
 
